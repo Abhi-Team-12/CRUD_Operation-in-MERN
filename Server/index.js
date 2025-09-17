@@ -40,7 +40,7 @@ app.put('/update/:id', (req, res) => {
 //     const id = req.params.id;
 //     User.findByIdAndDelete(id)
 //         .then((res) => res.json({message: "User deleted successfully",user: res}))
-//         .catch(err => res.status(400).json('Error: ' + err));
+//         .catch(err => res.status(500).json('Error: ' + err));
 // });
 
 app.delete('/delete/:id', (req, res) => {
